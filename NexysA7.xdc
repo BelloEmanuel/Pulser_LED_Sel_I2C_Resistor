@@ -13,11 +13,10 @@ set_property -dict {PACKAGE_PIN C4 IOSTANDARD LVCMOS33} [get_ports uart_rx];
 # USB-UART: acknowledgement transmitted by the FPGA to the computer
 set_property -dict {PACKAGE_PIN D4 IOSTANDARD LVCMOS33} [get_ports uart_tx];
 
-# Switch-IC control signals V1/V2, Pins 3 and 4 JXADC
+# LED Switch-IC control signals V1/V2, Pins 3 and 4 JXADC
 set_property -dict {PACKAGE_PIN B18 IOSTANDARD LVCMOS33} [get_ports {led_sel[0]}];
 set_property -dict {PACKAGE_PIN B16 IOSTANDARD LVCMOS33} [get_ports {led_sel[1]}];
 
-# I2C digital potentiometers on PMOD JA. External 4.7 kOhm pull-ups to 3.3 V
-# are fitted on both lines; do not add FPGA pull-ups or drive the lines high.
-set_property -dict {PACKAGE_PIN C17 IOSTANDARD LVCMOS33} [get_ports i2c_sda]; # JA1
-set_property -dict {PACKAGE_PIN D18 IOSTANDARD LVCMOS33} [get_ports i2c_scl]; # JA2
+# I2C communication with MCP4561 Resistors, SDA: JA1, SCL: JA2, External 4.7 kOhm pull-ups to 3.3 V
+set_property -dict {PACKAGE_PIN C17 IOSTANDARD LVCMOS33} [get_ports i2c_sda];
+set_property -dict {PACKAGE_PIN D18 IOSTANDARD LVCMOS33} [get_ports i2c_scl];
