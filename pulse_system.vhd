@@ -136,7 +136,7 @@ begin
 
 
     -- The implemented communication protocoll is:
-    -- 1.) x"A5" is sent
+    -- 1.) x"A0" is sent
     -- 2.) the target location is sent
     -- 3.) the operation is sent
     -- 4.) the MSB is sent
