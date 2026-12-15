@@ -228,7 +228,7 @@ begin
 
                         ack_index <= 0;
                         ack_state <= ACK_SEND;
-                    elsif byte_received = '1' then
+                    elsif byte_received = '1' and resistance_rx_state = RES_IDLE and resistance_pending = '0' then
                         case rx_byte is
                             when x"31" | x"32" | x"33" | x"72" | x"73" | x"74" =>
                                 ack_command <= rx_byte;
