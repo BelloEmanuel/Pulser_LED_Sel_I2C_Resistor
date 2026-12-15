@@ -277,7 +277,7 @@ int main(int argc, char *argv[]) {
       }
     }
     const unsigned char target = command_name == "R_SiPM_Bias" ? 0x01 : 0x02;
-    uart_command = {0xA5, target, operation,
+    uart_command = {0xA0, target, operation,
                     static_cast<unsigned char>((value >> 8) & 0x01),
                     static_cast<unsigned char>(value & 0xFF)};
     resistance_command = true;
